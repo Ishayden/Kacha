@@ -4,6 +4,13 @@ import CoreGraphics
 import Foundation
 import SwiftUI
 
+/// 支持非激活悬浮面板下首次点击即响应按钮（不吞第一下点击）的 NSHostingView 子类
+public final class ToolbarHostingView<Content: View>: NSHostingView<Content> {
+    public override func acceptsFirstMouse(for event: NSEvent?) -> Bool {
+        true
+    }
+}
+
 @MainActor
 public protocol CaptureCanvasViewDelegate: AnyObject {
     func canvasDidActivate(_ canvas: CaptureCanvasView)
@@ -91,7 +98,7 @@ public final class CaptureCanvasView: NSView, NSTextFieldDelegate {
             onCopyAndFinish: { [weak self] in self?.requestCopyAndFinish() },
             onCancel: { [weak self] in self?.delegate?.canvasRequestCancel(self!) }
         )
-        let hosting = NSHostingView(rootView: toolbarView)
+        let hosting = ToolbarHostingView(rootView: toolbarView)
         hosting.sizingOptions = [.intrinsicContentSize]
         hosting.clipsToBounds = false
         hosting.isHidden = true

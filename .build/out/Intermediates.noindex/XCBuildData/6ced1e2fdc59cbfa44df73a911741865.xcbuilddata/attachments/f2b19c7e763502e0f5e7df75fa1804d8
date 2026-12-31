@@ -1,0 +1,96 @@
+{
+  "" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.dia",
+    "emit-module-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-emit-module.dia",
+    "pch" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.swiftdeps"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationModels.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationRenderer.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/FloatingToolbarView.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/AppSettings.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/AppSettings.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/KachaAppDelegate.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/PreferencesWindowController.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/StatusBarController.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/StatusBarController.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/StatusBarController.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/StatusBarController.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CaptureEngine.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CoordinateConverter.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/HotKeyManager.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/PermissionManager.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PermissionManager.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PermissionManager.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/PermissionManager.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Export/ImageExporter.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/ImageExporter.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/ImageExporter.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/ImageExporter.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCanvasView.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCoordinator.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureOverlayPanel.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/LoupeRenderer.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.o"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/SelectionGeometry.swift" : {
+    "index-unit-output-path" : "/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.o"
+  }
+}

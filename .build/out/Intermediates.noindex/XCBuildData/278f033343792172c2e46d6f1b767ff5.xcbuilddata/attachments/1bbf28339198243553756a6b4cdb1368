@@ -1,0 +1,179 @@
+{
+  "" : {
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.dia",
+    "emit-module-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-emit-module.dia",
+    "pch" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.swiftdeps"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationModels.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationRenderer.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/FloatingToolbarView.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/AppSettings.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AppSettings~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/KachaAppDelegate.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/KachaAppDelegate~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/PreferencesWindowController.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PreferencesWindowController~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/StatusBarController.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/StatusBarController~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CaptureEngine.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureEngine~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CoordinateConverter.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CoordinateConverter~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/HotKeyManager.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/HotKeyManager~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/PermissionManager.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/PermissionManager~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Export/ImageExporter.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/ImageExporter~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCanvasView.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCanvasView~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCoordinator.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureCoordinator~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureOverlayPanel.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/CaptureOverlayPanel~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/LoupeRenderer.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/LoupeRenderer~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/SelectionGeometry.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/SelectionGeometry~partial.swiftmodule"
+  }
+}

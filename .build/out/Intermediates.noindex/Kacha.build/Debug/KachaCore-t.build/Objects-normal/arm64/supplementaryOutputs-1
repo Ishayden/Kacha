@@ -1,0 +1,23 @@
+{
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationModels.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.dia",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationModels.swiftdeps"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationRenderer.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.dia",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/AnnotationRenderer.swiftdeps"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/FloatingToolbarView.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.dia",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaCore-t.build/Objects-normal/arm64/FloatingToolbarView.swiftdeps"
+  }
+}

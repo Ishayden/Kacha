@@ -1,7 +1,7 @@
 import AppKit
 import SwiftUI
 
-/// 毛玻璃质感浮动标注工具栏（嵌入全屏遮罩窗口，自动避让屏幕边缘且切换工具零跳动）
+/// 毛玻璃质感浮动标注工具栏（全按钮满格矩形热区 + 悬停高亮反馈 + 切换零跳动）
 public struct FloatingToolbarView: View {
     public static let mainBarHeight: CGFloat = 40
     public static let reservedTotalHeight: CGFloat = 76
@@ -59,38 +59,31 @@ public struct FloatingToolbarView: View {
     private var mainToolbarRow: some View {
         HStack(spacing: 4) {
             ForEach(AnnotationTool.allCases) { tool in
-                Button {
+                ToolbarIconButton(
+                    isActive: state.activeTool == tool,
+                    tooltip: tool.title
+                ) {
                     if state.activeTool == tool && tool != .select {
                         state.activeTool = .select
                     } else {
                         state.activeTool = tool
                     }
-                } label: {
-                    Group {
-                        if tool == .text {
-                            TextToolIconShape()
-                                .stroke(
-                                    style: StrokeStyle(
-                                        lineWidth: 1.65,
-                                        lineCap: .round,
-                                        lineJoin: .round
-                                    )
+                } content: {
+                    if tool == .text {
+                        TextToolIconShape()
+                            .stroke(
+                                style: StrokeStyle(
+                                    lineWidth: 1.65,
+                                    lineCap: .round,
+                                    lineJoin: .round
                                 )
-                                .frame(width: 14, height: 14)
-                        } else {
-                            Image(systemName: tool.symbolName)
-                                .font(.system(size: 13.5, weight: .medium))
-                        }
+                            )
+                            .frame(width: 14, height: 14)
+                    } else {
+                        Image(systemName: tool.symbolName)
+                            .font(.system(size: 13.5, weight: .medium))
                     }
-                    .frame(width: 28, height: 28)
-                    .foregroundStyle(state.activeTool == tool ? Color.white : Color.primary)
-                    .background(
-                        RoundedRectangle(cornerRadius: 6, style: .continuous)
-                            .fill(state.activeTool == tool ? Color.accentColor : Color.clear)
-                    )
                 }
-                .buttonStyle(.plain)
-                .help(tool.title)
             }
 
             Divider()
@@ -98,98 +91,63 @@ public struct FloatingToolbarView: View {
                 .padding(.horizontal, 3)
 
             if state.isWindowSelection {
-                Button {
+                ToolbarIconButton(
+                    isActive: false,
+                    foreground: state.useRoundedWindowCorners ? Color.accentColor : Color.secondary,
+                    tooltip: state.useRoundedWindowCorners ? "已启用窗口圆角裁剪（点击切换为直角）" : "直角窗口裁剪（点击启用圆角）"
+                ) {
                     state.useRoundedWindowCorners.toggle()
                     AppSettings.shared.windowRoundedCorners = state.useRoundedWindowCorners
-                } label: {
+                } content: {
                     Image(systemName: state.useRoundedWindowCorners ? "square.on.circle.fill" : "square")
                         .font(.system(size: 13, weight: .medium))
-                        .frame(width: 28, height: 28)
-                        .foregroundStyle(state.useRoundedWindowCorners ? Color.accentColor : Color.secondary)
                 }
-                .buttonStyle(.plain)
-                .help(state.useRoundedWindowCorners ? "已启用窗口圆角裁剪（点击切换为直角）" : "直角窗口裁剪（点击启用圆角）")
             }
 
-            Button(action: onUndo) {
+            ToolbarIconButton(
+                isActive: false,
+                isDisabled: !state.canUndo,
+                tooltip: "撤销 (⌘Z)",
+                action: onUndo
+            ) {
                 Image(systemName: "arrow.uturn.backward")
                     .font(.system(size: 13, weight: .medium))
-                    .frame(width: 26, height: 28)
             }
-            .buttonStyle(.plain)
-            .disabled(!state.canUndo)
-            .opacity(state.canUndo ? 1.0 : 0.35)
-            .help("撤销 (⌘Z)")
 
-            Button(action: onRedo) {
+            ToolbarIconButton(
+                isActive: false,
+                isDisabled: !state.canRedo,
+                tooltip: "重做 (⌘⇧Z)",
+                action: onRedo
+            ) {
                 Image(systemName: "arrow.uturn.forward")
                     .font(.system(size: 13, weight: .medium))
-                    .frame(width: 26, height: 28)
             }
-            .buttonStyle(.plain)
-            .disabled(!state.canRedo)
-            .opacity(state.canRedo ? 1.0 : 0.35)
-            .help("重做 (⌘⇧Z)")
 
             Divider()
                 .frame(height: 18)
                 .padding(.horizontal, 3)
 
-            Button(action: onSave) {
+            ToolbarIconButton(
+                isActive: false,
+                tooltip: "保存为 PNG (⌘S)",
+                action: onSave
+            ) {
                 Image(systemName: "square.and.arrow.down")
                     .font(.system(size: 13.5, weight: .medium))
-                    .frame(width: 28, height: 28)
             }
-            .buttonStyle(.plain)
-            .help("保存为 PNG (⌘S)")
 
-            Button(action: onCancel) {
+            ToolbarIconButton(
+                isActive: false,
+                foreground: .red,
+                tooltip: "取消截图 (Esc)",
+                action: onCancel
+            ) {
                 Image(systemName: "xmark")
                     .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(.red)
-                    .frame(width: 28, height: 28)
             }
-            .buttonStyle(.plain)
-            .help("取消截图 (Esc)")
 
-            Button(action: onCopyAndFinish) {
-                Text("完成")
-                    .font(.system(size: 12.5, weight: .semibold))
-                    .lineLimit(1)
-                    .fixedSize(horizontal: true, vertical: false)
-                    .foregroundStyle(.white)
-                    .shadow(color: .black.opacity(0.22), radius: 1, y: 0.5)
-                    .padding(.horizontal, 13)
-                    .frame(height: 28)
-                    .background(
-                        RoundedRectangle(cornerRadius: 7, style: .continuous)
-                            .fill(
-                                LinearGradient(
-                                    colors: [
-                                        Color(red: 0.22, green: 0.80, blue: 0.38),
-                                        Color(red: 0.15, green: 0.68, blue: 0.30)
-                                    ],
-                                    startPoint: .top,
-                                    endPoint: .bottom
-                                )
-                            )
-                    )
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 7, style: .continuous)
-                            .strokeBorder(
-                                LinearGradient(
-                                    colors: [Color.white.opacity(0.42), Color.white.opacity(0.12)],
-                                    startPoint: .top,
-                                    endPoint: .bottom
-                                ),
-                                lineWidth: 0.8
-                            )
-                    )
-                    .shadow(color: Color(red: 0.16, green: 0.72, blue: 0.32).opacity(0.32), radius: 4, y: 1.5)
-            }
-            .buttonStyle(.plain)
-            .fixedSize(horizontal: true, vertical: false)
-            .help("复制到剪贴板并完成 (Enter / 双击)")
+            ToolbarFinishButton(action: onCopyAndFinish)
         }
         .fixedSize(horizontal: true, vertical: false)
         .padding(.horizontal, 8)
@@ -203,26 +161,28 @@ public struct FloatingToolbarView: View {
     }
 
     private var secondaryStyleRow: some View {
-        HStack(spacing: 8) {
-            // 3 档粗细/字号圆点
-            HStack(spacing: 6) {
+        HStack(spacing: 6) {
+            // 3 档粗细/字号圆点（扩大满格 24x22 矩形热区）
+            HStack(spacing: 2) {
                 ForEach(StrokeSize.allCases) { size in
                     Button {
                         state.strokeSize = size
                     } label: {
-                        Circle()
-                            .fill(state.strokeSize == size ? Color.primary : Color.secondary.opacity(0.5))
-                            .frame(width: size.dotDiameter, height: size.dotDiameter)
-                            .frame(width: 20, height: 20)
-                            .background(
-                                Circle()
-                                    .strokeBorder(
-                                        state.strokeSize == size ? Color.accentColor : Color.clear,
-                                        lineWidth: 1.5
-                                    )
-                            )
+                        ZStack {
+                            Circle()
+                                .strokeBorder(
+                                    state.strokeSize == size ? Color.accentColor : Color.clear,
+                                    lineWidth: 1.5
+                                )
+                                .frame(width: 20, height: 20)
+                            Circle()
+                                .fill(state.strokeSize == size ? Color.primary : Color.secondary.opacity(0.55))
+                                .frame(width: size.dotDiameter, height: size.dotDiameter)
+                        }
+                        .frame(width: 24, height: 22)
+                        .contentShape(Rectangle())
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(ToolbarPressableStyle())
                 }
             }
 
@@ -230,8 +190,8 @@ public struct FloatingToolbarView: View {
                 Divider()
                     .frame(height: 14)
 
-                // 颜色预设
-                HStack(spacing: 6) {
+                // 颜色预设（扩大满格 22x22 矩形热区）
+                HStack(spacing: 3) {
                     ForEach(AnnotationPaletteColor.presets) { color in
                         Button {
                             state.activeColor = color
@@ -250,22 +210,140 @@ public struct FloatingToolbarView: View {
                                     color: state.activeColor == color ? color.swiftUIColor.opacity(0.6) : .clear,
                                     radius: 3
                                 )
+                                .frame(width: 22, height: 22)
+                                .contentShape(Rectangle())
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(ToolbarPressableStyle())
                         .help(color.name)
                     }
                 }
             }
         }
         .fixedSize(horizontal: true, vertical: false)
-        .padding(.horizontal, 10)
-        .padding(.vertical, 5)
+        .padding(.horizontal, 8)
+        .padding(.vertical, 4)
         .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
         .overlay(
             RoundedRectangle(cornerRadius: 8, style: .continuous)
                 .strokeBorder(Color.white.opacity(0.18), lineWidth: 0.8)
         )
         .shadow(color: .black.opacity(0.22), radius: 8, y: 3)
+    }
+}
+
+/// 具有完整 28x28 无死角矩形点击热区、悬停高亮底色与按压反馈的工具栏按钮
+private struct ToolbarIconButton<Content: View>: View {
+    let isActive: Bool
+    var isDisabled: Bool = false
+    var foreground: Color? = nil
+    let tooltip: String
+    let action: () -> Void
+    @ViewBuilder let content: () -> Content
+
+    @State private var isHovered = false
+
+    var body: some View {
+        Button(action: action) {
+            content()
+                .frame(width: 28, height: 28)
+                .foregroundStyle(resolvedForeground)
+                .background(
+                    RoundedRectangle(cornerRadius: 6, style: .continuous)
+                        .fill(resolvedBackground)
+                )
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(ToolbarPressableStyle())
+        .disabled(isDisabled)
+        .opacity(isDisabled ? 0.35 : 1.0)
+        .onHover { hovering in
+            isHovered = hovering
+            if hovering {
+                NSCursor.arrow.set()
+            }
+        }
+        .help(tooltip)
+    }
+
+    private var resolvedForeground: Color {
+        if isActive {
+            return .white
+        }
+        return foreground ?? .primary
+    }
+
+    private var resolvedBackground: Color {
+        if isActive {
+            return .accentColor
+        }
+        if isHovered && !isDisabled {
+            return Color.primary.opacity(0.12)
+        }
+        return Color.white.opacity(0.001)
+    }
+}
+
+/// 绿色「完成」主行动按钮（全区域点击响应 + 悬停微亮与按压反馈）
+private struct ToolbarFinishButton: View {
+    let action: () -> Void
+    @State private var isHovered = false
+
+    var body: some View {
+        Button(action: action) {
+            Text("完成")
+                .font(.system(size: 12.5, weight: .semibold))
+                .lineLimit(1)
+                .fixedSize(horizontal: true, vertical: false)
+                .foregroundStyle(.white)
+                .shadow(color: .black.opacity(0.22), radius: 1, y: 0.5)
+                .padding(.horizontal, 13)
+                .frame(height: 28)
+                .background(
+                    RoundedRectangle(cornerRadius: 7, style: .continuous)
+                        .fill(
+                            LinearGradient(
+                                colors: isHovered
+                                    ? [Color(red: 0.26, green: 0.85, blue: 0.42), Color(red: 0.18, green: 0.73, blue: 0.33)]
+                                    : [Color(red: 0.22, green: 0.80, blue: 0.38), Color(red: 0.15, green: 0.68, blue: 0.30)],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            )
+                        )
+                )
+                .overlay(
+                    RoundedRectangle(cornerRadius: 7, style: .continuous)
+                        .strokeBorder(
+                            LinearGradient(
+                                colors: [Color.white.opacity(0.45), Color.white.opacity(0.12)],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            ),
+                            lineWidth: 0.8
+                        )
+                )
+                .shadow(color: Color(red: 0.16, green: 0.72, blue: 0.32).opacity(0.32), radius: 4, y: 1.5)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(ToolbarPressableStyle())
+        .fixedSize(horizontal: true, vertical: false)
+        .onHover { hovering in
+            isHovered = hovering
+            if hovering {
+                NSCursor.arrow.set()
+            }
+        }
+        .help("复制到剪贴板并完成 (Enter / 双击)")
+    }
+}
+
+/// 轻量按压反馈样式，强制整块矩形可点击，避免 .plain 样式在空心图形处漏点
+private struct ToolbarPressableStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .contentShape(Rectangle())
+            .scaleEffect(configuration.isPressed ? 0.94 : 1.0)
+            .opacity(configuration.isPressed ? 0.85 : 1.0)
+            .animation(.easeOut(duration: 0.08), value: configuration.isPressed)
     }
 }
 
@@ -276,17 +354,14 @@ private struct TextToolIconShape: Shape {
         let h = rect.height
         var p = Path()
 
-        // 顶部横梁与左右下垂衬线短耳
         p.move(to: CGPoint(x: w * 0.16, y: h * 0.31))
         p.addLine(to: CGPoint(x: w * 0.16, y: h * 0.15))
         p.addLine(to: CGPoint(x: w * 0.84, y: h * 0.15))
         p.addLine(to: CGPoint(x: w * 0.84, y: h * 0.31))
 
-        // 中央主竖干
         p.move(to: CGPoint(x: w * 0.50, y: h * 0.15))
         p.addLine(to: CGPoint(x: w * 0.50, y: h * 0.86))
 
-        // 底部水平衬线托座
         p.move(to: CGPoint(x: w * 0.33, y: h * 0.86))
         p.addLine(to: CGPoint(x: w * 0.67, y: h * 0.86))
 

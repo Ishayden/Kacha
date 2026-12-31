@@ -1,0 +1,17 @@
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationModels.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationRenderer.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/FloatingToolbarView.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/AppSettings.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/KachaAppDelegate.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/PreferencesWindowController.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/App/StatusBarController.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CaptureEngine.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/CoordinateConverter.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/HotKeyManager.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Core/PermissionManager.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Export/ImageExporter.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCanvasView.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureCoordinator.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/CaptureOverlayPanel.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/LoupeRenderer.swift
+/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Overlay/SelectionGeometry.swift

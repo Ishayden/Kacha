@@ -1,0 +1,12 @@
+{
+  "/Users/hayden/Documents/Business/Kacha/Sources/KachaCore/Annotation/AnnotationModels.swift" : {
+    "abi-baseline-json" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore.abi.json",
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-primary.dia",
+    "objc-header" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore-Swift.h",
+    "swiftdoc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore.swiftdoc",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore.swiftmodule",
+    "swiftsourceinfo" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Release/KachaCore-t.build/Objects-normal/arm64/KachaCore.swiftsourceinfo"
+  }
+}

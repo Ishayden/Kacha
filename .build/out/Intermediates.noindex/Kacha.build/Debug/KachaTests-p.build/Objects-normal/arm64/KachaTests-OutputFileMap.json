@@ -1,0 +1,69 @@
+{
+  "" : {
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/KachaTests-primary.dia",
+    "emit-module-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/KachaTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/KachaTests-primary-emit-module.dia",
+    "pch" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/KachaTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/KachaTests-primary.swiftdeps"
+  },
+  "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Tests/KachaTests/AnnotationGeometryTests.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/AnnotationGeometryTests~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Tests/KachaTests/CoordinateConverterTests.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/CoordinateConverterTests~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Tests/KachaTests/HotKeyTests.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/HotKeyTests~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Tests/KachaTests/ImageExporterTests.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/ImageExporterTests~partial.swiftmodule"
+  },
+  "/Users/hayden/Documents/Business/Kacha/Tests/KachaTests/SelectionGeometryTests.swift" : {
+    "const-values" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.swiftconstvalues",
+    "dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.d",
+    "diagnostics" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.dia",
+    "index-unit-output-path" : "/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.o",
+    "llvm-bc" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.bc",
+    "object" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.o",
+    "swift-dependencies" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests.swiftdeps",
+    "swiftmodule" : "/Users/hayden/Documents/Business/Kacha/.build/out/Intermediates.noindex/Kacha.build/Debug/KachaTests-p.build/Objects-normal/arm64/SelectionGeometryTests~partial.swiftmodule"
+  }
+}

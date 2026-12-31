@@ -1,0 +1,14 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'KachaTests-product' in project 'Kacha'
+➜ Dependency on target 'KachaTests-product' in project 'Kacha' via transitive dependency through 'KachaTests-test-runner'
+➜ Explicit dependency on target 'Kacha-product' in project 'Kacha'
+➜ Explicit dependency on target 'KachaCore-product' in project 'Kacha'
+➜ Explicit dependency on target 'KachaCore' in project 'Kacha'
+Target 'KachaCore-product' in project 'Kacha'
+➜ Explicit dependency on target 'KachaCore' in project 'Kacha'
+Target 'Kacha-product' in project 'Kacha'
+➜ Explicit dependency on target 'KachaCore' in project 'Kacha'
+Target 'KachaTests-product' in project 'Kacha'
+➜ Explicit dependency on target 'KachaCore' in project 'Kacha'
+Target 'KachaCore' in project 'Kacha' (no dependencies)

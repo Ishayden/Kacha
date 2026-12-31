@@ -1,0 +1,4 @@
+module KachaCore {
+header "KachaCore-Swift.h"
+export *
+}
